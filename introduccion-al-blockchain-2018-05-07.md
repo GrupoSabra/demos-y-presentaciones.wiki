@@ -34,6 +34,12 @@ geth --nodiscover --networkid 777 --datadir .ethereum/ --mine --rpc --rpcapi eth
 1) Agregar "personal" en el switch “--rpcapi” para poder interactuar con la billetera del nodo
 2) Agregar el switch “--password” apuntando a un archivo con la password en texto plano de la cuenta especificada en “Which accounts are allowed to seal?”
 
+## Herramientas de desarrollo
+
+* Visual Studio Community 2017: https://www.visualstudio.com/downloads/
+* Visual Studio Code: https://code.visualstudio.com/
+* "solidity" extension para Visual Studio Code: https://marketplace.visualstudio.com/items?itemName=JuanBlanco.solidity
+
 # Solidity
 
 ## Links
